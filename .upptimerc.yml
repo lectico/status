@@ -31,7 +31,7 @@ status-website:
   baseUrl: /
   name: Lectico Status
   introTitle: "**Lectico Status**"
-  introMessage: Real-time uptime and incident history for the Lectico platform. Checks run every 5 minutes from GitHub Actions.
+  introMessage: Uptime and incident history for the Lectico platform, checked automatically.
   navbar:
     - title: Status
       href: /
@@ -40,13 +40,3 @@ status-website:
 
 assignees:
   - orincon0506
-
-i18n:
-  activeIncidents: Incidentes activos
-  allSystemsOperational: Todos los sistemas operativos
-  incidentReport: Informe de incidente
-  pastIncidents: Incidentes pasados
-  resolvedIncidents: Incidentes resueltos
-  upLabel: Operativo
-  downLabel: Caido
-  degradedLabel: Degradado
