@@ -6,8 +6,8 @@ sites:
     url: https://api.lectico.com/v1/health
     expectedStatusCodes:
       - 200
-  - name: Widget
-    url: https://api.lectico.com/storage/v1/object/public/widget/v1/tutor-ia-widget.js
+  - name: Chat widget
+    url: https://api.lectico.com/storage/v1/object/public/widget/v1/lectico-widget.js
     expectedStatusCodes:
       - 200
       - 304
